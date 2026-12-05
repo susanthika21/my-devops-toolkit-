@@ -71,6 +71,9 @@ terraform apply -auto-approve
 **6. Access Your Application & Inspect State**
 Check your Terraform outputs and open the printed URL (`http://localhost:8085`) in your browser to see the **Welcome to nginx! page:**
 
+<img width="533" height="160" alt="Screenshot 2026-12-05 233702" src="https://github.com/user-attachments/assets/664ca495-26bc-4070-b7ff-2ecf04c9d42a" />
+
+---
 ```Bash
 terraform state list
 terraform output webapp_url
