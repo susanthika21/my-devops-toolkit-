@@ -38,38 +38,38 @@ terraform -version
 └── README.md          # Project documentation and step-by-step guide
 ```
 ## 🛠️ Step-by-Step Deployment Guide
-1. Clone the Repository & Navigate to the Folder
+**1. Clone the Repository & Navigate to the Folder**
 ```Bash
 git clone [https://github.com/susanthika21/my-devops-toolkit-.git](https://github.com/susanthika21/my-devops-toolkit-.git)
 cd my-devops-toolkit-/terraform-container-infra
 ```
-2. Customize Your Deployment (Optional)
-Edit terraform.tfvars to personalize your container name or local port:
+**2. Customize Your Deployment (Optional)**
+Edit `terraform.tfvars` to personalize your container name or local port:
 
 ```Terraform
 container_name = "weekend-project-webapp"
 external_port  = 8085
 ```
-3. Initialize Terraform
-Downloads the required Docker provider plugin so Terraform knows how to communicate with Docker:
+**3. Initialize Terraform**
+Downloads the required **Docker provider plugin** so Terraform knows how to communicate with Docker:
 
 ```Bash
 terraform init
 ```
-4. Preview the Execution Plan
+**4. Preview the Execution Plan**
 Performs a "dry run" and shows exactly what resources will be created before making any changes:
 
 ```Bash
 terraform plan
 ```
-5. Deploy Infrastructure
+**5. Deploy Infrastructure**
 Pulls the Nginx image and starts the container automatically:
 
 ```Bash
 terraform apply -auto-approve
 ```
-6. Access Your Application & Inspect State
-Check your Terraform outputs and open http://localhost:8085 in your browser to see the Welcome to nginx! page:
+**6. Access Your Application & Inspect State**
+Check your Terraform outputs and open the printed URL (`http://localhost:8085`) in your browser to see the **Welcome to nginx! page:**
 
 ```Bash
 terraform state list
@@ -105,3 +105,21 @@ Solution: Make sure Docker Desktop is running in the background with WSL2 integr
 ✅ Managed the full infrastructure lifecycle (init, plan, apply, destroy)
 
 ✅ Tracked infrastructure resources using terraform.tfstate
+
+## 🔗 Next Steps & Support
+-Explore the Terraform Docker Provider Docs
+
+-Review the Terraform Azure Provider Docs for cloud deployments
+
+-Integrate Terraform into a GitHub Actions CI/CD pipeline
+
+---
+
+<div align="center">
+
+**Happy Infrastructure Building! 🎉**
+
+### 🤝 Author
+**Susanthika** — [GitHub Profile](https://github.com/susanthika21)
+
+</div>
