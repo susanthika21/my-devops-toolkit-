@@ -3,7 +3,8 @@ name: CI/CD Docker Pipeline
 on:
   push:
     branches: [ "main", "master" ]
-
+    paths:
+      - 'ci-cd-local-deploy/**'
 jobs:
   build-and-push:
     runs-on: ubuntu-latest
